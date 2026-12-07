@@ -16,7 +16,7 @@ func TestGetBodyParamVars(t *testing.T) {
 		"SharedScope", "Ancestors", "DomainGroupMoid", "Owners", "Tags", "DisplayNames", "ObjectType",
 		"ModTime", "Moid", "VersionContext", "Parent", "PermissionResources", "ClassId", "AccountMoid",
 		"CreateTime", "ClassId", "ObjectType", "Description", "Name", "ApplianceAccount", "Organization",
-		"Profiles", "ClassId", "ObjectType", "Timezone", "AuthenticatedNtpServers", "Enabled", "NtpServers"}
+		"Profiles", "ClassId", "ObjectType", "Timezone", "AuthenticatedNtpServers", "Enabled", "NtpServers", "TrustPoints"}
 	assert.ElementsMatch(t, names, expected)
 }
 
